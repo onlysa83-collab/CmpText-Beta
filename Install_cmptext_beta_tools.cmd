@@ -1,5 +1,4 @@
-echo "CmpText Tools installer"
-
+echo CmpText Tools installer
 @echo off
 dotnet --version >nul 2>&1
 
